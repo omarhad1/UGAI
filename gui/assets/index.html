@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UGAI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="bgParticles"></canvas>
+
+    <div class="light light-1"></div>
+    <div class="light light-2"></div>
+
+    <main class="app">
+
+        <!-- ECRAN PRINCIPAL -->
+        <section id="Oval" class="screen">
+
+            <div class="glass-panel">
+
+                <div class="top-badge">
+                    <span class="badge-dot"></span>
+                    <span>UGAI Assistant</span>
+                </div>
+
+                <div id="wave-visual">
+                    <svg id="waveSvg" viewBox="0 0 500 500"></svg>
+
+                    <div class="center-core">
+                        <span>UGAI</span>
+                    </div>
+                </div>
+
+                <h1 class="text">Ask me anything</h1>
+
+                <p class="subtitle">
+                    Ton assistant IA personnel
+                </p>
+
+                <div id="textInput">
+
+                    <input 
+                        type="text" 
+                        id="chatbox" 
+                        placeholder="Type here..."
+                        autocomplete="off"
+                    >
+
+                    <button id="SendBtn" class="action-btn" title="Envoyer">
+                        ➤
+                    </button>
+
+                    <button id="MicBtn" class="action-btn" title="Micro">
+                        🎙
+                    </button>
+
+                    <button id="ChatBtn" class="action-btn" title="Chat">
+                        💬
+                    </button>
+
+                    <button id="SettingsBtn" class="action-btn" title="Paramètres">
+                        ⚙
+                    </button>
+
+                </div>
+
+                <p id="miniStatus" class="mini-status">
+                    Assistant prêt
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ECRAN MICRO / ECOUTE -->
+        <section id="SiriWave" class="screen" hidden>
+
+            <div class="glass-panel listening-panel">
+
+                <button id="BackBtn" class="back-btn">
+                    ←
+                </button>
+
+                <div class="listening-header">
+                    <span class="badge-dot"></span>
+                    <span>Voice mode</span>
+                </div>
+
+                <h2 class="siri-message">
+                    Listening...
+                </h2>
+
+                <div class="voice-bars">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p class="voice-subtitle">
+                    Parle maintenant à ton assistant
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- À garder si tu lances le projet avec Python Eel -->
+    <script type="text/javascript" src="/eel.js"></script>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
